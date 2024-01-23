@@ -6,8 +6,7 @@ Source & Copyright -> [https://brendonmatheson.com/2020/02/20/monitoring-apc-ups
 			<h1>Monitoring APC UPS Units with Prometheus on Raspberry Pi</h1>
 			<p>Home, Bangkok, Thailand, 2020-02-20 22:14 +0700</p>
 <div style="position: relative; height: 450px;">
-	<div style="height: 450px; width: 100%; background: url('https://brendonmatheson.com/content/2020/2020-02-20-monitoring-apc-ups-units-with-prometheus-on-raspberry-pi/IMG_8051.jpg'); background-position: center; background-repeat: no-repeat; background-attachment: scroll; background-size: cover; ">&nbsp;</div>
-	
+	<p><img src="https://brendonmatheson.com//content/2020/2020-02-20-monitoring-apc-ups-units-with-prometheus-on-raspberry-pi/IMG_8051.jpg" alt="" class="img-fluid" /></p>
 </div>
 			<div class="content">
 				<p>I’ve recently implemented Prometheus so I can monitor my new KVM host which replaced my old VMWare ESXi hosts.  It occurred to me that maybe I could monitor my APC UPS units (one on my workstation and one on my server stack) also using Prometheus.</p>
