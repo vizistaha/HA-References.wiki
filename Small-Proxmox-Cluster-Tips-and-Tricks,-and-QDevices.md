@@ -1,3 +1,6 @@
+# Source & Copyright
+[https://www.apalrd.net/posts/2022/cluster_qdevice/](https://www.apalrd.net/posts/2022/cluster_qdevice/)
+
 <div class="post">
   <h1 class="post-title">
     <a href="https://www.apalrd.net/posts/2022/cluster_qdevice/">Small Proxmox Cluster Tips and Tricks, and QDevices</a></h1>
